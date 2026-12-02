@@ -1,5 +1,5 @@
 {
-  "note": "Giảm synthetic từ 200 xuống 100 ảnh để đo ảnh hưởng của lượng dữ liệu mô phỏng.",
+  "note": "Giảm số lượng ảnh mô phỏng xuống 100 để kiểm tra tỷ lệ pha trộn real/synth.",
   "real": 1,
   "synth": {
     "count": 100

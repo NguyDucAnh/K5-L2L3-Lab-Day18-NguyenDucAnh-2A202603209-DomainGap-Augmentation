@@ -1,5 +1,5 @@
 {
-  "note": "Trộn 200 ảnh synthetic với dữ liệu thật để kiểm tra tác động lên AP50 ảnh thật.",
+  "note": "Thêm 200 ảnh mô phỏng vào real_only để xem AP50 trên ảnh thật có tăng không.",
   "real": 1,
   "synth": {
     "count": 200

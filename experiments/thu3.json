@@ -1,10 +1,15 @@
 {
-  "note": "Giữ 100 ảnh synthetic và thêm lật ngang để đo riêng augmentation đơn giản.",
+  "note": "Kết hợp 100 ảnh mô phỏng cùng online augmentation để thu hẹp domain gap.",
   "real": 1,
   "synth": {
     "count": 100
   },
   "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "degrees": 10.0,
+    "scale": 0.3,
     "fliplr": 0.5
   },
   "offline": {},
