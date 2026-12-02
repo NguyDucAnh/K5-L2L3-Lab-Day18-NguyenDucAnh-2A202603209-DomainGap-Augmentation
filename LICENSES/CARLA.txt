@@ -4,11 +4,12 @@ Tác giả: nhóm CARLA và các bên đóng góp.
 
 Ảnh đường synthetic của bài được render bằng CARLA 0.9.16. Mã nguồn simulator
 dùng giấy phép MIT. README của CARLA 0.9.16 ghi asset (bản đồ, xe, mô hình 3D) dùng
-giấy phép CC-BY nhưng không ghi phiên bản; đội CARLA xác nhận không thể khẳng định là
-CC BY 4.0 (https://github.com/carla-simulator/carla/issues/9982). Unreal Engine 4 có
-điều khoản riêng, độc lập với giấy phép của CARLA.
-Các thành phần của bên thứ ba có thể có điều khoản riêng.
-Quyền tái phân phối các ảnh render đang chờ xác nhận.
+giấy phép CC-BY nhưng không ghi phiên bản. Trong phản hồi ngày 30/11/2026 ở
+https://github.com/carla-simulator/carla/issues/9982, đội CARLA xác nhận CC-BY cho
+asset và cho biết giấy phép này cho phép tái phân phối nếu đáp ứng yêu cầu ghi công;
+họ không xác nhận phiên bản CC-BY cụ thể hay đưa ra kết luận pháp lý cho mọi dataset.
+Unreal Engine 4 có điều khoản riêng, độc lập với giấy phép của CARLA. Các thành phần
+của bên thứ ba cũng có thể có điều khoản riêng.
 
 Bản dùng trong bài đã crop, đổi kích thước, mã hóa JPEG và tạo nhãn từ
 instance mask. Bản quyền và điều khoản của thành phần gốc do nguồn quyết định.

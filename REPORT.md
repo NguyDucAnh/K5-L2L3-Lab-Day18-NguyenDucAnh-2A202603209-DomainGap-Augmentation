@@ -3,7 +3,7 @@
 Mã số: 2A202603209
 
 Link fork GitHub: https://github.com/NguyDucAnh/K5-L2L3-Lab-Day18-NguyenDucAnh-2A202603209-DomainGap-Augmentation
-Nơi train và thiết bị: Google Colab, GPU T4.
+Nơi train và thiết bị: Kaggle, GPU T4.
 
 ## 1. Dữ liệu và rà nhãn
 
